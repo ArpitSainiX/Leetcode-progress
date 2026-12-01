@@ -1,5 +1,5 @@
 // LeetCode Solution: Ugly Number Iii
-// Submitted: 2026-12-01T16:34:19.907Z
+// Submitted: 2026-12-01T16:38:24.825Z
 // Language: Python3
 
 class Solution:
@@ -23,10 +23,8 @@ class Solution:
         
 
         lo, hi = 1, 2*10**9
-
         while lo < hi:
             mid = (lo + hi) // 2
-
             if count(mid) >= n:
                 hi = mid  #hi(mid) can be the answer so keep it.
             else:
