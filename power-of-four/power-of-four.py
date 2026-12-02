@@ -1,11 +1,11 @@
 // LeetCode Solution: Power Of Four
-// Submitted: 2026-12-02T17:08:12.718Z
+// Submitted: 2026-12-02T17:08:59.056Z
 // Language: Python3
 
 class Solution:
     def isPowerOfFour(self, n: int) -> bool:
         def f(i):
-            if i < 0:
+            if i == 0:
                 return False
             if i == 1:
                 return True
