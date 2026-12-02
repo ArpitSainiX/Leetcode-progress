@@ -1,5 +1,5 @@
 // LeetCode Solution: Power Of Four
-// Submitted: 2026-12-02T17:08:59.056Z
+// Submitted: 2026-12-02T17:09:18.439Z
 // Language: Python3
 
 class Solution:
@@ -9,7 +9,7 @@ class Solution:
                 return False
             if i == 1:
                 return True
-            if n % 4 == 0:
+            if i % 4 == 0:
                 return f(i//4)
             return False
         return f(n)
