@@ -1,5 +1,5 @@
 // LeetCode Solution: Power Of Three
-// Submitted: 2026-11-21T17:22:51.833Z
+// Submitted: 2026-12-03T15:29:36.622Z
 // Language: Python3
 
 class Solution:
