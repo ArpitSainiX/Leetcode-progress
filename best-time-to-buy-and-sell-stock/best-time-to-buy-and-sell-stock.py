@@ -1,11 +1,9 @@
 // LeetCode Solution: Best Time To Buy And Sell Stock
-// Submitted: 2026-08-15T06:02:04.306Z
+// Submitted: 2026-12-11T16:24:58.178Z
 // Language: Python3
 
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
-        
-
         min_value = float('inf')
         max_value = 0
 
