@@ -1,11 +1,11 @@
 // LeetCode Solution: Longest Substring With At Least K Repeating Characters
-// Submitted: 2026-12-16T15:38:52.445Z
+// Submitted: 2026-12-16T16:50:28.450Z
 // Language: Python3
 
 class Solution:
     def longestSubstring(self, s: str, k: int) -> int:
         def helper(l,r): 
-            if (r-l+1) < k:
+            if (r-l+1) < k: #it is the base case if the remaining length of string less than k.
                 return 0
             
             freq = {}
