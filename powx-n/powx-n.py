@@ -1,5 +1,5 @@
 // LeetCode Solution: Powx N
-// Submitted: 2026-12-18T15:42:10.424Z
+// Submitted: 2026-12-18T15:44:17.562Z
 // Language: Python3
 
 class Solution:
