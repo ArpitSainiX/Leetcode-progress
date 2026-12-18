@@ -1,5 +1,5 @@
 // LeetCode Solution: Powx N
-// Submitted: 2026-12-18T15:39:58.635Z
+// Submitted: 2026-12-18T15:42:10.424Z
 // Language: Python3
 
 class Solution:
@@ -8,16 +8,15 @@ class Solution:
             x = 1 / x
             n = -n
         
-        def f(x,n):
-            if n == 0:
+        def helper(exp):
+            if exp == 0:
                 return 1.0
-            if n == 1:
+            if exp == 1:
                 return x
             
-            half = f(x, n // 2)
-
-            if n % 2 == 0:
-                return half*half
+            half = helper(exp // 2)
+            if exp % 2 == 0:
+                return half * half
             else:
                 return half*half*x
-        return f(x,n)
+        return helper(n)
