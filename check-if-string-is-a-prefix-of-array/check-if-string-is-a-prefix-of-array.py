@@ -1,5 +1,5 @@
 // LeetCode Solution: Check If String Is A Prefix Of Array
-// Submitted: 2026-12-19T11:01:29.418Z
+// Submitted: 2026-12-19T11:04:20.278Z
 // Language: Python3
 
 class Solution:
