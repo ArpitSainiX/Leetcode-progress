@@ -1,5 +1,5 @@
 // LeetCode Solution: Sum Of Subarray Ranges
-// Submitted: 2026-12-20T12:51:59.350Z
+// Submitted: 2026-12-20T13:08:35.387Z
 // Language: Python3
 
 class Solution:
