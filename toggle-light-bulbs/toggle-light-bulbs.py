@@ -1,5 +1,5 @@
 // LeetCode Solution: Toggle Light Bulbs
-// Submitted: 2026-12-26T06:39:33.263Z
+// Submitted: 2026-12-26T06:41:46.404Z
 // Language: Python3
 
 class Solution:
@@ -13,7 +13,7 @@ class Solution:
         res = []
 
         for k, v in mp.items():
-            if v == 1:
+            if v % 2 != 0:
                 res.append(k)
         
         if len(res) == 0:
