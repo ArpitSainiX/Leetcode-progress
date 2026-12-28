@@ -1,5 +1,5 @@
 // LeetCode Solution: Third Maximum Number
-// Submitted: 2026-07-17T07:28:40.001Z
+// Submitted: 2026-12-28T11:02:14.326Z
 // Language: Python3
 
 class Solution:
