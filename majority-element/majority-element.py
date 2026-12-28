@@ -1,5 +1,5 @@
 // LeetCode Solution: Majority Element
-// Submitted: 2026-08-10T11:56:09.311Z
+// Submitted: 2026-12-28T11:01:34.225Z
 // Language: Python3
 
 class Solution:
