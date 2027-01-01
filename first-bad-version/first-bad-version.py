@@ -1,5 +1,5 @@
 // LeetCode Solution: First Bad Version
-// Submitted: 2027-01-01T14:26:02.461Z
+// Submitted: 2027-01-01T14:26:38.617Z
 // Language: Python3
 
 # The isBadVersion API is already defined for you.
@@ -7,7 +7,7 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        l,r = 0, n
+        l,r = 1, n
 
         while l < r:
             mid = (l+r)//2
