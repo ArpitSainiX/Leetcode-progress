@@ -1,5 +1,5 @@
 // LeetCode Solution: First Bad Version
-// Submitted: 2027-01-01T14:26:38.617Z
+// Submitted: 2027-01-01T14:27:03.802Z
 // Language: Python3
 
 # The isBadVersion API is already defined for you.
@@ -15,6 +15,6 @@ class Solution:
             if isBadVersion(mid):
                 r = mid
             else:
-                l += 1
+                l = mid + 1
         return l
 
